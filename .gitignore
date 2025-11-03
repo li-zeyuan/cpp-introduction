@@ -39,3 +39,10 @@
 
 # debug information files
 *.dwo
+
+main.dSYM
+.cache
+main
+build
+cmake-build-debug
+.idea
